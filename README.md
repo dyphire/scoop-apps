@@ -60,9 +60,10 @@ scoop bucket add apps https://gitee.com/kkzzhizhou/scoop-apps
 - xrgzs/sdoog
 - couleur-tweak-tips/utils
 - borger/scoop-emulators
+- kiennq/scoop-misc
+- cmontage/scoopbucket-third
 - ViCrack/scoop-bucket
 - akirco/aki-apps
-- cmontage/scoopbucket-third
 - wangzq/scoop-bucket
 - charmbracelet/scoop-bucket
 - everyx/scoop-bucket
