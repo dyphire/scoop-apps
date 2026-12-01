@@ -1,5 +1,5 @@
 {
-    "version": "0.4.1310",
+    "version": "0.4.1370",
     "description": "A powerful harness of its own, and the best herdr GUI.",
     "homepage": "https://alma.now",
     "license": "Proprietary",
@@ -9,14 +9,15 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.1310/alma-0.4.1310-win-x64.exe#/dl.7z",
-            "hash": "sha512:f0fc6a5613982867b0abf9f7f80e44381ab6367b155dc21f1496c72b70c218b0f646e3eeb59f8dbabdc0e0dc5b473d0e9513ea89c1f5457a6e26885c60e7ce9c"
+            "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.1370/alma-0.4.1370-win-x64.exe#/dl.7z",
+            "hash": "sha512:c788c9353657eeea4c85508bd251d8c24fffb1625e0f69d26ce45f53e7940568b0496598bb6a395d867b80d4d2bfd8ef09d060403b5e4761eee1825c4b5269e7"
         }
     },
     "pre_install": [
         "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall*\" -Force -Recurse",
         "if (!(Test-Path \"$persist_dir\\ui-prefs.json\")) { New-Item \"$dir\\ui-prefs.json\" | Out-Null }"
     ],
+    "bin": "Alma.exe",
     "shortcuts": [
         [
             "Alma.exe",
@@ -25,10 +26,12 @@
     ],
     "env_set": {
         "ALMA_DATA_DIR": "$dir\\data",
+        "ALMA_PLUGINS_DIR": "$dir\\plugins",
         "ALMA_NATIVE_PREFS": "$dir\\ui-prefs.json"
     },
     "persist": [
         "data",
+        "plugins",
         "ui-prefs.json"
     ],
     "checkver": {
