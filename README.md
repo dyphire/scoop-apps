@@ -78,9 +78,9 @@ scoop bucket add apps https://gitee.com/kkzzhizhou/scoop-apps
 - amorphobia/siku
 - naderi/scoop-bucket
 - jonz94/scoop-sarasa-nerd-fonts
-- WinApps-share/WinApps-bucket
 - NyaMisty/scoopbucketmisty
 - Scoopforge/Extras-Plus
+- WinApps-share/WinApps-bucket
 - kengwang/scoop-ctftools-bucket
 - brian6932/dank-scoop
 - Small-Ku/turbo-bucket

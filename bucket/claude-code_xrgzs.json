@@ -1,5 +1,5 @@
 {
-    "version": "2.1.332",
+    "version": "2.1.334",
     "description": "An agentic coding tool built by Anthropic that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows.",
     "homepage": "https://claude.com/product/claude-code",
     "license": {
@@ -15,12 +15,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.332/claude-win32-x64.zip",
-            "hash": "eafee4d453b21d5b4bd15fd185bf02a47e0144df9b58dabb8f21b56a86a7bee1"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.334/claude-win32-x64.zip",
+            "hash": "6fa2865a952c28ea0d4cdae13d719f2aabb56d71e5901938e1d0ac49df111bcd"
         },
         "arm64": {
-            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.332/claude-win32-arm64.zip",
-            "hash": "43919c74a670568f3c1c93ae513e4883193f3725e01b6fa4d9bd7df03ed85bfc"
+            "url": "https://github.com/anthropics/claude-code/releases/download/v2.1.334/claude-win32-arm64.zip",
+            "hash": "ff4654d46e20737455cf752b340a83d8f26b9237597d241e3bdf791c4273d82b"
         }
     },
     "bin": "claude.exe",
