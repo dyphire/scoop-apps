@@ -1,16 +1,16 @@
 {
-  "version": "3.7.1-beta2",
+  "version": "3.7.2-beta2",
   "description": "Extend your GitHub workflow beyond your browser.",
   "homepage": "https://desktop.github.com/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/desktop/desktop/releases/download/release-3.7.1-beta2/GitHubDesktop-3.7.1-beta2-x64-full.nupkg",
-      "hash": "a69ee139e9a8c8018641fa1e0157ba49de5ea6d9da7e90e86b26fa322b8f991a"
+      "url": "https://github.com/desktop/desktop/releases/download/release-3.7.2-beta2/GitHubDesktop-3.7.2-beta2-x64-full.nupkg",
+      "hash": "a376d7aaf46e5ceb7dcb3266131bda1ee6ccb5c44fb36ad500c0d5e4ae9f00fc"
     },
     "arm64": {
-      "url": "https://github.com/desktop/desktop/releases/download/release-3.7.1-beta2/GitHubDesktop-3.7.1-beta2-arm64-full.nupkg",
-      "hash": "79af4b06b8ecb02811a67ae362f418f230db2edfe5c6d25494e95a808bfa110b"
+      "url": "https://github.com/desktop/desktop/releases/download/release-3.7.2-beta2/GitHubDesktop-3.7.2-beta2-arm64-full.nupkg",
+      "hash": "da7034753f601fc849da97e72ba60a4516753dbc911f5c2b2c0d198ad00e45d1"
     }
   },
   "extract_dir": "lib\\net45",

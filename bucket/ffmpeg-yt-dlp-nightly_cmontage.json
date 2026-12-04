@@ -1,5 +1,5 @@
 {
-  "version": "20261129-129398-gbfce5ca571",
+  "version": "20261203-129477-g0c92fd587b",
   "description": "FFmpeg nightly build for yt-dlp.",
   "homepage": "https://github.com/yt-dlp/FFmpeg-Builds",
   "license": "MIT",
@@ -8,19 +8,19 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-29-21-54/ffmpeg-N-129398-gbfce5ca571-win64-gpl.zip",
-      "hash": "ce4085b082cc458feb9fd32770896261db385cc8e18058925502437ed26c8a6d",
-      "extract_dir": "ffmpeg-N-129398-gbfce5ca571-win64-gpl"
+      "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-03-16-33/ffmpeg-N-129477-g0c92fd587b-win64-gpl.zip",
+      "hash": "37330ca4f8ff6cf186d4ee4d2ae46160fbe6502e2dc9825b519e79a7adb4947b",
+      "extract_dir": "ffmpeg-N-129477-g0c92fd587b-win64-gpl"
     },
     "32bit": {
-      "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-29-21-54/ffmpeg-N-129398-gbfce5ca571-win32-gpl.zip",
-      "hash": "49f9398b830f8ded5032bfc31a080ab61bd0eeb4260c0a7d797510b97da85fd0",
-      "extract_dir": "ffmpeg-N-129398-gbfce5ca571-win32-gpl"
+      "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-03-16-33/ffmpeg-N-129477-g0c92fd587b-win32-gpl.zip",
+      "hash": "66a54c4901c25677b8b18791af38ba6823ab5a0cc3ca78faa3eb3898cbd38310",
+      "extract_dir": "ffmpeg-N-129477-g0c92fd587b-win32-gpl"
     },
     "arm64": {
-      "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-11-29-21-54/ffmpeg-N-129398-gbfce5ca571-winarm64-gpl.zip",
-      "hash": "ed22597338fe023cbc6e57bbe0fbdbb6279ad27cbbcc4f01d5d4767fab4c7366",
-      "extract_dir": "ffmpeg-N-129398-gbfce5ca571-winarm64-gpl"
+      "url": "https://github.com/yt-dlp/FFmpeg-Builds/releases/download/autobuild-2026-12-03-16-33/ffmpeg-N-129477-g0c92fd587b-winarm64-gpl.zip",
+      "hash": "f36c9e6f35d61e141d7cbb50d349bf3b4ca815a95774e1453d71270dc04c962c",
+      "extract_dir": "ffmpeg-N-129477-g0c92fd587b-winarm64-gpl"
     }
   },
   "bin": [

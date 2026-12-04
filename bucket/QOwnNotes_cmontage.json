@@ -1,0 +1,24 @@
+{
+  "homepage": "https://www.qownnotes.org/",
+  "version": "26.12.1",
+  "license": "GPL-2.0-only",
+  "url": "https://github.com/pbek/QOwnNotes/releases/download/v26.12.1/QOwnNotes.zip",
+  "hash": "1054ec577167be3a8fbd99e8df368f40cc4d8d340ae16561cd237f54fb101503",
+  "bin": "QOwnNotes.exe",
+  "shortcuts": [
+    [
+      "QOwnNotes.exe",
+      "QOwnNotes",
+      "--portable"
+    ]
+  ],
+  "persist": "Data",
+  "checkver": {
+    "url": "https://api.github.com/repos/pbek/QOwnNotes/releases/latest",
+    "jp": "$.name",
+    "regex": "Release v(.*)"
+  },
+  "autoupdate": {
+    "url": "https://github.com/pbek/QOwnNotes/releases/download/v$version/QOwnNotes.zip"
+  }
+}

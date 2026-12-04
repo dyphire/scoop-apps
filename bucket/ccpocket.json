@@ -1,12 +1,12 @@
 {
-  "version": "1.193.0+356",
+  "version": "1.201.0+370",
   "description": "Mobile client for Codex and Claude, controlling coding agents from your phone through a WebSocket bridge.",
-  "homepage": "https://github.com/K9i-0/ccpocket",
+  "homepage": "https://github.com/K9i-0/sozoro",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/K9i-0/ccpocket/releases/download/windows%2Fv1.193.0%2B356/CC-Pocket-windows-x64-v1.193.0.zip",
-      "hash": "1b8248de69bffedc2957a147fea02facaeaecf42639a515701548cf84290e608"
+      "url": "https://github.com/K9i-0/sozoro/releases/download/windows%2Fv1.201.0%2B370/CC-Pocket-windows-x64-v1.201.0.zip",
+      "hash": "7525f29c9e5edd4637cde323ff556e73d2daee37f50ec84469b482b93b12e652"
     }
   },
   "extract_dir": "CC-Pocket-windows-x64",
@@ -19,19 +19,20 @@
   "checkver": {
     "script": [
       "$headers = @{ 'User-Agent' = 'Scoop ccpocket manifest' }",
-      "$url = 'https://api.github.com/repos/K9i-0/ccpocket/releases'",
+      "$url = 'https://api.github.com/repos/K9i-0/sozoro/releases'",
       "$response = Invoke-WebRequest -Uri $url -UseBasicParsing -Headers $headers",
       "$response.Content"
     ],
-    "regex": "\"browser_download_url\"\\s*:\\s*\"https://github.com/K9i-0/ccpocket/releases/download/windows/v(?<version>[0-9.]+)%2B(?<build>[0-9]+)/CC-Pocket-windows-x64-v[0-9.]+\\.zip\"",
+    "regex": "\"browser_download_url\"\\s*:\\s*\"https://github.com/K9i-0/(?:ccpocket|sozoro)/releases/download/windows/v(?<version>[0-9.]+)%2B(?<build>[0-9]+)/CC-Pocket-windows-x64-v[0-9.]+\\.zip\"",
     "replace": "${version}+${build}"
   },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/K9i-0/ccpocket/releases/download/windows%2Fv$matchVersion%2B$matchBuild/CC-Pocket-windows-x64-v$matchVersion.zip"
+        "url": "https://github.com/K9i-0/sozoro/releases/download/windows%2Fv$matchVersion%2B$matchBuild/CC-Pocket-windows-x64-v$matchVersion.zip"
       }
     },
     "extract_dir": "CC-Pocket-windows-x64"
-  }
+  },
+  "notes": "上游仓库已从 K9i-0/ccpocket 更名为 K9i-0/sozoro，本清单仍使用应用名 ccpocket。"
 }
