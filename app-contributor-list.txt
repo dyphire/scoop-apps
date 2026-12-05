@@ -518,6 +518,7 @@ apps2samsung.json    ScoopInstaller/Extras
 tabula.json    ScoopInstaller/Extras
 divoom-cli.json    ScoopInstaller/Extras
 vcredist-aio.json    ScoopInstaller/Extras
+git-knife.json    ScoopInstaller/Extras
 syncback.json    ScoopInstaller/Extras
 czkawka-gui.json    ScoopInstaller/Extras
 cascadeur.json    ScoopInstaller/Extras
@@ -7171,6 +7172,7 @@ tdengine-enterprise-client.json    hoilc/scoop-lemon
 skylark_hoilc.json    hoilc/scoop-lemon
 wsl-usb-manager.json    hoilc/scoop-lemon
 cz.json    hoilc/scoop-lemon
+ainiee_hoilc.json    hoilc/scoop-lemon
 fusion-lang.json    hoilc/scoop-lemon
 igv_hoilc.json    hoilc/scoop-lemon
 sprite.json    hoilc/scoop-lemon
@@ -11674,6 +11676,7 @@ CreaWriter.json    dodorz/scoop
 Starship.json    dodorz/scoop
 LunarVim_dodorz.json    dodorz/scoop
 Notion-Enhancer.json    dodorz/scoop
+Winc_dodorz.json    dodorz/scoop
 CADCraft_dodorz.json    dodorz/scoop
 NeeView_dodorz.json    dodorz/scoop
 CompareAdvance.json    dodorz/scoop
@@ -12941,6 +12944,31 @@ xemu-dev_borger.json    borger/scoop-emulators
 shadps4-dev_borger.json    borger/scoop-emulators
 cxbx-reloaded_borger.json    borger/scoop-emulators
 lichii.json    borger/scoop-emulators
+dotnet-preview.json    kiennq/scoop-misc
+win32yank.json    kiennq/scoop-misc
+emacs-x.json    kiennq/scoop-misc
+emacs-k.json    kiennq/scoop-misc
+llvm-x.json    kiennq/scoop-misc
+gsudo-x.json    kiennq/scoop-misc
+vscode-dev.json    kiennq/scoop-misc
+opencode-x.json    kiennq/scoop-misc
+cemuhook-webgyro.json    kiennq/scoop-misc
+cemuhook-x.json    kiennq/scoop-misc
+cascadiacode-pl.json    kiennq/scoop-misc
+uwphook.json    kiennq/scoop-misc
+joyshockmapper.json    kiennq/scoop-misc
+golang.json    kiennq/scoop-misc
+proton-launcher.json    kiennq/scoop-misc
+cemu-x.json    kiennq/scoop-misc
+pwsh-x.json    kiennq/scoop-misc
+sak_kiennq.json    kiennq/scoop-misc
+uutils-diffutils.json    kiennq/scoop-misc
+vscode-x.json    kiennq/scoop-misc
+emacs-lsp-booster.json    kiennq/scoop-misc
+ryusak.json    kiennq/scoop-misc
+sourcedepot.json    kiennq/scoop-misc
+neomacs-k.json    kiennq/scoop-misc
+emax64.json    kiennq/scoop-misc
 firefox-policies.json    cmontage/scoopbucket-third
 MouseInc_cmontage.json    cmontage/scoopbucket-third
 nightly-patrol.webhook.example.json    cmontage/scoopbucket-third
@@ -18155,7 +18183,7 @@ cascadiacode-italic.json    cmontage/scoopbucket-third
 cascadiacode-pl-italic-static.json    cmontage/scoopbucket-third
 cascadiacode-pl-italic.json    cmontage/scoopbucket-third
 cascadiacode-pl-static.json    cmontage/scoopbucket-third
-cascadiacode-pl.json    cmontage/scoopbucket-third
+cascadiacode-pl_cmontage.json    cmontage/scoopbucket-third
 cascadiacode-pl_KnotUntied.json    cmontage/scoopbucket-third
 cascadiacode-pl_ShuguangSun.json    cmontage/scoopbucket-third
 cascadiacode-static.json    cmontage/scoopbucket-third
@@ -18228,14 +18256,14 @@ celestite-launcher.json    cmontage/scoopbucket-third
 cell.json    cmontage/scoopbucket-third
 cemu-dev_cmontage.json    cmontage/scoopbucket-third
 cemu-dev_borger.json    cmontage/scoopbucket-third
-cemu-x.json    cmontage/scoopbucket-third
+cemu-x_cmontage.json    cmontage/scoopbucket-third
 cemu_cmontage.json    cmontage/scoopbucket-third
 cemu_Deide.json    cmontage/scoopbucket-third
 cemu_ScoopInstaller.json    cmontage/scoopbucket-third
 cemu_borger.json    cmontage/scoopbucket-third
 cemu_hermanjustnu.json    cmontage/scoopbucket-third
-cemuhook-webgyro.json    cmontage/scoopbucket-third
-cemuhook-x.json    cmontage/scoopbucket-third
+cemuhook-webgyro_cmontage.json    cmontage/scoopbucket-third
+cemuhook-x_cmontage.json    cmontage/scoopbucket-third
 cemuhook_cmontage.json    cmontage/scoopbucket-third
 centbrowser-portable.json    cmontage/scoopbucket-third
 centbrowser-setup.json    cmontage/scoopbucket-third
@@ -19650,7 +19678,7 @@ dotnet-desktop-runtime_kidonng.json    cmontage/scoopbucket-third
 dotnet-generic-unpacker_cmontage.json    cmontage/scoopbucket-third
 dotnet-install_cmontage.json    cmontage/scoopbucket-third
 dotnet-nightly_cmontage.json    cmontage/scoopbucket-third
-dotnet-preview.json    cmontage/scoopbucket-third
+dotnet-preview_cmontage.json    cmontage/scoopbucket-third
 dotnet-runtime-lts.json    cmontage/scoopbucket-third
 dotnet-script_batkiz.json    cmontage/scoopbucket-third
 dotnet-sdk-lts_cmontage.json    cmontage/scoopbucket-third
@@ -20012,11 +20040,11 @@ elyoffice.json    cmontage/scoopbucket-third
 elyoffice_batkiz.json    cmontage/scoopbucket-third
 elyterminal_batkiz.json    cmontage/scoopbucket-third
 emacs-aot.json    cmontage/scoopbucket-third
-emacs-k.json    cmontage/scoopbucket-third
+emacs-k_cmontage.json    cmontage/scoopbucket-third
 emacs-kiennq-ucrt-mps.json    cmontage/scoopbucket-third
 emacs-kiennq-ucrt.json    cmontage/scoopbucket-third
 emacs-kiennq.json    cmontage/scoopbucket-third
-emacs-lsp-booster.json    cmontage/scoopbucket-third
+emacs-lsp-booster_cmontage.json    cmontage/scoopbucket-third
 emacs-lsp-booster_ShuguangSun.json    cmontage/scoopbucket-third
 emacs-mplscorwin.json    cmontage/scoopbucket-third
 emacs-nodeps.json    cmontage/scoopbucket-third
@@ -20025,7 +20053,7 @@ emacs-pretest.json    cmontage/scoopbucket-third
 emacs-pretest_ShuguangSun.json    cmontage/scoopbucket-third
 emacs-tree-sitter-module-ucrt64.json    cmontage/scoopbucket-third
 emacs-tree-sitter-module.json    cmontage/scoopbucket-third
-emacs-x.json    cmontage/scoopbucket-third
+emacs-x_cmontage.json    cmontage/scoopbucket-third
 emacs_cmontage.json    cmontage/scoopbucket-third
 emacs27.2_cmontage.json    cmontage/scoopbucket-third
 emacs30-tree-sitter-module-ucrt64.json    cmontage/scoopbucket-third
@@ -20035,7 +20063,7 @@ emacs31-tree-sitter-module.json    cmontage/scoopbucket-third
 emacs_ShuguangSun.json    cmontage/scoopbucket-third
 emaki_cmontage.json    cmontage/scoopbucket-third
 emax64-pdumper_cmontage.json    cmontage/scoopbucket-third
-emax64.json    cmontage/scoopbucket-third
+emax64_cmontage.json    cmontage/scoopbucket-third
 embarcadero-dev-cpp-no-compiler.json    cmontage/scoopbucket-third
 embarcadero-dev-cpp.json    cmontage/scoopbucket-third
 embcc.json    cmontage/scoopbucket-third
@@ -21402,7 +21430,7 @@ goku_cmontage.json    cmontage/scoopbucket-third
 goland-eap_cmontage.json    cmontage/scoopbucket-third
 goland-rc_cmontage.json    cmontage/scoopbucket-third
 goland_cmontage.json    cmontage/scoopbucket-third
-golang.json    cmontage/scoopbucket-third
+golang_cmontage.json    cmontage/scoopbucket-third
 golangci-lint_batkiz.json    cmontage/scoopbucket-third
 golauncher.json    cmontage/scoopbucket-third
 goldendict-ng_cmontage.json    cmontage/scoopbucket-third
@@ -21640,7 +21668,7 @@ gshark.json    cmontage/scoopbucket-third
 gsmartcontrol_cmontage.json    cmontage/scoopbucket-third
 gsmartcontrol_rasa.json    cmontage/scoopbucket-third
 gstreamer_cmontage.json    cmontage/scoopbucket-third
-gsudo-x.json    cmontage/scoopbucket-third
+gsudo-x_cmontage.json    cmontage/scoopbucket-third
 gsudo.json    cmontage/scoopbucket-third
 gsudo@1.0.2.json    cmontage/scoopbucket-third
 gsudo@1.3.0.json    cmontage/scoopbucket-third
@@ -22581,7 +22609,7 @@ joplin_DoveBoy.json    cmontage/scoopbucket-third
 josm_cmontage.json    cmontage/scoopbucket-third
 jot_cmontage.json    cmontage/scoopbucket-third
 journey_cmontage.json    cmontage/scoopbucket-third
-joyshockmapper.json    cmontage/scoopbucket-third
+joyshockmapper_cmontage.json    cmontage/scoopbucket-third
 joytokey.json    cmontage/scoopbucket-third
 jpad.json    cmontage/scoopbucket-third
 jpass_cmontage.json    cmontage/scoopbucket-third
@@ -23358,7 +23386,7 @@ llvm-cvp.json    cmontage/scoopbucket-third
 llvm-full_cmontage.json    cmontage/scoopbucket-third
 llvm-mingw_cmontage.json    cmontage/scoopbucket-third
 llvm-mingw_chawyehsu.json    cmontage/scoopbucket-third
-llvm-x.json    cmontage/scoopbucket-third
+llvm-x_cmontage.json    cmontage/scoopbucket-third
 llvm.json    cmontage/scoopbucket-third
 llvm@10.0.0.json    cmontage/scoopbucket-third
 llvm@12.0.1.json    cmontage/scoopbucket-third
@@ -24533,7 +24561,7 @@ neohtop-cli.json    cmontage/scoopbucket-third
 neohtop_cmontage.json    cmontage/scoopbucket-third
 neohtop_TianXiaTech.json    cmontage/scoopbucket-third
 neokikoeru.json    cmontage/scoopbucket-third
-neomacs-k.json    cmontage/scoopbucket-third
+neomacs-k_cmontage.json    cmontage/scoopbucket-third
 neoray_cmontage.json    cmontage/scoopbucket-third
 neovide-beta.json    cmontage/scoopbucket-third
 neovide-dev_cmontage.json    cmontage/scoopbucket-third
@@ -25262,7 +25290,7 @@ opencode-desktop_cmontage.json    cmontage/scoopbucket-third
 opencode-desktop_WinApps-share.json    cmontage/scoopbucket-third
 opencode-desktop_zeldrisho.json    cmontage/scoopbucket-third
 opencode-rune.json    cmontage/scoopbucket-third
-opencode-x.json    cmontage/scoopbucket-third
+opencode-x_cmontage.json    cmontage/scoopbucket-third
 opencode1_cmontage.json    cmontage/scoopbucket-third
 opencode2-aoks.json    cmontage/scoopbucket-third
 opencode2-beta_cmontage.json    cmontage/scoopbucket-third
@@ -26659,7 +26687,7 @@ proton-authenticator_zeldrisho.json    cmontage/scoopbucket-third
 proton-drive_cmontage.json    cmontage/scoopbucket-third
 proton-drive_naderi.json    cmontage/scoopbucket-third
 proton-drive_zeldrisho.json    cmontage/scoopbucket-third
-proton-launcher.json    cmontage/scoopbucket-third
+proton-launcher_cmontage.json    cmontage/scoopbucket-third
 proton-mail-export_cmontage.json    cmontage/scoopbucket-third
 proton-mail_cmontage.json    cmontage/scoopbucket-third
 proton-mail_zeldrisho.json    cmontage/scoopbucket-third
@@ -26818,7 +26846,7 @@ pwsh-fxdep_cmontage.json    cmontage/scoopbucket-third
 pwsh-fxdepWinDesk_cmontage.json    cmontage/scoopbucket-third
 pwsh-man-highlighting.json    cmontage/scoopbucket-third
 pwsh-syntax-highlighting.json    cmontage/scoopbucket-third
-pwsh-x.json    cmontage/scoopbucket-third
+pwsh-x_cmontage.json    cmontage/scoopbucket-third
 pwsh.json    cmontage/scoopbucket-third
 pwsh@7.6.1.json    cmontage/scoopbucket-third
 pwsh_DoveBoy.json    cmontage/scoopbucket-third
@@ -27751,7 +27779,7 @@ ryujinx_Deide.json    cmontage/scoopbucket-third
 ryujinx_babo4d.json    cmontage/scoopbucket-third
 ryujinx_borger.json    cmontage/scoopbucket-third
 ryujinx_hermanjustnu.json    cmontage/scoopbucket-third
-ryusak.json    cmontage/scoopbucket-third
+ryusak_cmontage.json    cmontage/scoopbucket-third
 ryzen-controller_cmontage.json    cmontage/scoopbucket-third
 s.json    cmontage/scoopbucket-third
 s2cb_cmontage.json    cmontage/scoopbucket-third
@@ -28491,7 +28519,7 @@ source-han-serif-vf-ttc.json    cmontage/scoopbucket-third
 source2viewer_cmontage.json    cmontage/scoopbucket-third
 sourcecodepro-variable.json    cmontage/scoopbucket-third
 sourcecodepro.json    cmontage/scoopbucket-third
-sourcedepot.json    cmontage/scoopbucket-third
+sourcedepot_cmontage.json    cmontage/scoopbucket-third
 sourcegit_cmontage.json    cmontage/scoopbucket-third
 sourcetrail_cmontage.json    cmontage/scoopbucket-third
 sourcetree_ScoopInstaller.json    cmontage/scoopbucket-third
@@ -29923,7 +29951,7 @@ uuremote_cmontage.json    cmontage/scoopbucket-third
 uutils-coreutils@0.0.14.json    cmontage/scoopbucket-third
 uutils-coreutils@0.0.18.json    cmontage/scoopbucket-third
 uutils-coreutils_Locietta.json    cmontage/scoopbucket-third
-uutils-diffutils.json    cmontage/scoopbucket-third
+uutils-diffutils_cmontage.json    cmontage/scoopbucket-third
 uutils-diffutils_404NetworkError.json    cmontage/scoopbucket-third
 uutils-findutils_404NetworkError.json    cmontage/scoopbucket-third
 uutils-findutils_Locietta.json    cmontage/scoopbucket-third
@@ -29936,7 +29964,7 @@ uvtt2fgu_cmontage.json    cmontage/scoopbucket-third
 uwamp_cmontage.json    cmontage/scoopbucket-third
 uwamp_ACooper81.json    cmontage/scoopbucket-third
 uwd.json    cmontage/scoopbucket-third
-uwphook.json    cmontage/scoopbucket-third
+uwphook_cmontage.json    cmontage/scoopbucket-third
 uzdoom_cmontage.json    cmontage/scoopbucket-third
 v-weekly_cmontage.json    cmontage/scoopbucket-third
 v2ray-beta_cmontage.json    cmontage/scoopbucket-third
@@ -30264,7 +30292,7 @@ vs_community-aoks.json    cmontage/scoopbucket-third
 vscan_cmontage.json    cmontage/scoopbucket-third
 vscan_bright-angel.json    cmontage/scoopbucket-third
 vscli_cmontage.json    cmontage/scoopbucket-third
-vscode-dev.json    cmontage/scoopbucket-third
+vscode-dev_cmontage.json    cmontage/scoopbucket-third
 vscode-insider.json    cmontage/scoopbucket-third
 vscode-insiders-portable_cmontage.json    cmontage/scoopbucket-third
 vscode-insiders_cmontage.json    cmontage/scoopbucket-third
@@ -30276,7 +30304,7 @@ vscode-portable-association.json    cmontage/scoopbucket-third
 vscode-portable.json    cmontage/scoopbucket-third
 vscode-portable32.json    cmontage/scoopbucket-third
 vscode-portapps.json    cmontage/scoopbucket-third
-vscode-x.json    cmontage/scoopbucket-third
+vscode-x_cmontage.json    cmontage/scoopbucket-third
 vscode_cmontage.json    cmontage/scoopbucket-third
 vscode@1.59.1.json    cmontage/scoopbucket-third
 vscode@1.64.0.json    cmontage/scoopbucket-third
@@ -33518,6 +33546,7 @@ qbldx-mod_hu3rror.json    hu3rror/scoop-muggle
 usbeam-hosts-editor_hu3rror.json    hu3rror/scoop-muggle
 locale-remulator_hu3rror.json    hu3rror/scoop-muggle
 picgo_hu3rror.json    hu3rror/scoop-muggle
+framely.json    hu3rror/scoop-muggle
 neovim_hu3rror.json    hu3rror/scoop-muggle
 vcredist-aio_hu3rror.json    hu3rror/scoop-muggle
 dota2_ahk_hu3rror.json    hu3rror/scoop-muggle
@@ -33540,6 +33569,7 @@ context-menu-manager_hu3rror.json    hu3rror/scoop-muggle
 k2pdfopt_hu3rror.json    hu3rror/scoop-muggle
 163MusicLyrics_hu3rror.json    hu3rror/scoop-muggle
 imgo_hu3rror.json    hu3rror/scoop-muggle
+dalibre_hu3rror.json    hu3rror/scoop-muggle
 FFRename-pro_hu3rror.json    hu3rror/scoop-muggle
 kikoplay_hu3rror.json    hu3rror/scoop-muggle
 mpv-easy-player_hu3rror.json    hu3rror/scoop-muggle
@@ -33552,6 +33582,7 @@ md5checker-cn_hu3rror.json    hu3rror/scoop-muggle
 uup-download-wizard-converter_hu3rror.json    hu3rror/scoop-muggle
 MiSans_hu3rror.json    hu3rror/scoop-muggle
 anx-reader_hu3rror.json    hu3rror/scoop-muggle
+mydouyin.json    hu3rror/scoop-muggle
 spek-X_hu3rror.json    hu3rror/scoop-muggle
 cheat-engine_hu3rror.json    hu3rror/scoop-muggle
 blacksreen-bat_hu3rror.json    hu3rror/scoop-muggle
@@ -33689,6 +33720,7 @@ lito-music_hu3rror.json    hu3rror/scoop-muggle
 logseq_hu3rror.json    hu3rror/scoop-muggle
 tsftool_hu3rror.json    hu3rror/scoop-muggle
 supergrate_hu3rror.json    hu3rror/scoop-muggle
+meiro.json    hu3rror/scoop-muggle
 slk-img2pixel_hu3rror.json    hu3rror/scoop-muggle
 totalcmd-mod_hu3rror.json    hu3rror/scoop-muggle
 prtscr_hu3rror.json    hu3rror/scoop-muggle
@@ -33871,6 +33903,7 @@ plain-craft-launcher_amorphobia.json    amorphobia/siku
 posh-cd_amorphobia.json    amorphobia/siku
 bark-server-v3_amorphobia.json    amorphobia/siku
 pocket-id_amorphobia.json    amorphobia/siku
+baidunetdisk_amorphobia.json    amorphobia/siku
 winrar-zh-cn_amorphobia.json    amorphobia/siku
 clash-for-windows_amorphobia.json    amorphobia/siku
 bark-server-v2_amorphobia.json    amorphobia/siku
@@ -34649,11 +34682,13 @@ handbrake_WinApps-share.json    WinApps-share/WinApps-bucket
 utools_WinApps-share.json    WinApps-share/WinApps-bucket
 wps_WinApps-share.json    WinApps-share/WinApps-bucket
 dsh-desktop_WinApps-share.json    WinApps-share/WinApps-bucket
+mister-download-manager_WinApps-share.json    WinApps-share/WinApps-bucket
 flclash-np_WinApps-share.json    WinApps-share/WinApps-bucket
 n-m3u8dl-re_WinApps-share.json    WinApps-share/WinApps-bucket
 winscp_WinApps-share.json    WinApps-share/WinApps-bucket
 steam_WinApps-share.json    WinApps-share/WinApps-bucket
 ollama_WinApps-share.json    WinApps-share/WinApps-bucket
+mister-download-manager-np.json    WinApps-share/WinApps-bucket
 reqable-np_WinApps-share.json    WinApps-share/WinApps-bucket
 apifox_WinApps-share.json    WinApps-share/WinApps-bucket
 jianying_WinApps-share.json    WinApps-share/WinApps-bucket
@@ -35535,6 +35570,7 @@ keep-sorted_aliesbelik.json    aliesbelik/poldi
 bartib_aliesbelik.json    aliesbelik/poldi
 zns_aliesbelik.json    aliesbelik/poldi
 todoist-cli_aliesbelik.json    aliesbelik/poldi
+mq-tui_aliesbelik.json    aliesbelik/poldi
 json-tui_aliesbelik.json    aliesbelik/poldi
 tredis_aliesbelik.json    aliesbelik/poldi
 humanlog_aliesbelik.json    aliesbelik/poldi
@@ -35562,7 +35598,6 @@ certinfo_aliesbelik.json    aliesbelik/poldi
 fast_aliesbelik.json    aliesbelik/poldi
 sping_aliesbelik.json    aliesbelik/poldi
 omnidiff_aliesbelik.json    aliesbelik/poldi
-mq_aliesbelik.json    aliesbelik/poldi
 httprobe_aliesbelik.json    aliesbelik/poldi
 whris_aliesbelik.json    aliesbelik/poldi
 termora_aliesbelik.json    aliesbelik/poldi
@@ -35682,6 +35717,7 @@ oha.json    aliesbelik/poldi
 restfox_aliesbelik.json    aliesbelik/poldi
 focus_aliesbelik.json    aliesbelik/poldi
 bandwhich.json    aliesbelik/poldi
+mq_aliesbelik.json    aliesbelik/poldi
 octosql.json    aliesbelik/poldi
 plow_aliesbelik.json    aliesbelik/poldi
 riff_aliesbelik.json    aliesbelik/poldi
@@ -37227,6 +37263,7 @@ palworld-save-pal_cc713.json    cc713/ownscoop
 llama-cpp-launcher_cc713.json    cc713/ownscoop
 LinguaGacha_cc713.json    cc713/ownscoop
 tchess_cc713.json    cc713/ownscoop
+mogan_cc713.json    cc713/ownscoop
 cudatext-addons_cc713.json    cc713/ownscoop
 uniextract2-gvp9000_cc713.json    cc713/ownscoop
 bililive-go_cc713.json    cc713/ownscoop
@@ -38941,7 +38978,6 @@ helix-aoks_AntonOks.json    AntonOks/scoop-aoks
 bulkrenameutility-aoks_AntonOks.json    AntonOks/scoop-aoks
 VictoriaMetrics-aoks_AntonOks.json    AntonOks/scoop-aoks
 vs_community-aoks_AntonOks.json    AntonOks/scoop-aoks
-fabric-ai-aoks_AntonOks.json    AntonOks/scoop-aoks
 dotnet-desktop-runtime-aoks_AntonOks.json    AntonOks/scoop-aoks
 folderscanultra-aoks_AntonOks.json    AntonOks/scoop-aoks
 tirith-aoks_AntonOks.json    AntonOks/scoop-aoks
