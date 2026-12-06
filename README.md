@@ -38,8 +38,8 @@ scoop bucket add apps https://gitee.com/kkzzhizhou/scoop-apps
 - hoilc/scoop-lemon
 - arch3rPro/PST-Bucket
 - borger/scoop-galaxy-integrations
-- TheCjw/scoop-retools
 - ScoopInstaller/Nirsoft
+- TheCjw/scoop-retools
 - kodybrown/scoop-nirsoft
 - TheRandomLabs/scoop-nonportable
 - littleli/scoop-clojure
@@ -54,8 +54,8 @@ scoop bucket add apps https://gitee.com/kkzzhizhou/scoop-apps
 - KNOXDEV/wsl
 - ScoopInstaller/PHP
 - echoiron/echo-scoop
-- dodorz/scoop
 - ScoopInstaller/Sysinternals
+- dodorz/scoop
 - hermanjustnu/scoop-emulators
 - xrgzs/sdoog
 - couleur-tweak-tips/utils

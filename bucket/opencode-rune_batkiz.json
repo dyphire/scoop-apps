@@ -1,16 +1,16 @@
 {
-    "version": "0.0.0-dev-539",
+    "version": "0.0.0-dev-545",
     "description": "Native OpenCode desktop client built with Rust and Rune (dev channel).",
     "homepage": "https://github.com/anomalyco/opencode-rune",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-539/OpenCode-Rune-0.0.0-dev-539-windows-x64.zip",
-            "hash": "60b771c8a83d07bf8d24565609ea22df4498324fc27d2e05255830a06858457b"
+            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-545/OpenCode-Rune-0.0.0-dev-545-windows-x64.zip",
+            "hash": "c95f698bf896017b40c25768bac413df675c0b58df276e9b83ce65ef97eea02b"
         },
         "arm64": {
-            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-539/OpenCode-Rune-0.0.0-dev-539-windows-arm64.zip",
-            "hash": "56bc49a2b6634e086c84b29adad439aaa9a4e88cf94fb8413ce9809db41b1049"
+            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-545/OpenCode-Rune-0.0.0-dev-545-windows-arm64.zip",
+            "hash": "428334600e4aa7370d1c87aadbe93e01213941bf6a61fb388523a46fb1177acc"
         }
     },
     "shortcuts": [
