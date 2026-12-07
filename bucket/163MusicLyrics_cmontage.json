@@ -1,0 +1,49 @@
+{
+  "version": "8.1.0",
+  "description": "NetEase cloud music lyrics downloader for Windows",
+  "homepage": "https://github.com/jitwxs/163MusicLyrics",
+  "license": "Apache-2.0",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/jitwxs/163MusicLyrics/releases/download/v8.1/MusicLyricApp-8.1.0-win-x64.zip",
+      "hash": "2e30251b85bd42b2ee75309bfc510c6def3d8a1c4db721184aea5ca1b1e5bcc5"
+    },
+    "32bit": {
+      "url": "https://github.com/jitwxs/163MusicLyrics/releases/download/v8.1/MusicLyricApp-8.1.0-win-x86.zip",
+      "hash": "2d370dbb573f08805597d66141c120f0ff21cc644cf569f01432a7cd93a3fd2c"
+    }
+  },
+  "shortcuts": [
+    [
+      "MusicLyricApp.exe",
+      "Music Lyric"
+    ]
+  ],
+  "persist_external": "$env:APPDATA\\MusicLyricApp",
+  "post_install": [
+    "$helper = (Resolve-Path \"$bucketsdir/*/scripts/persist-external.ps1\" -ErrorAction SilentlyContinue | Select-Object -First 1).Path",
+    "if (!$helper) { throw 'persist_external: persist-external.ps1 not found under scripts/ in any bucket' }",
+    ". $helper",
+    "Invoke-PersistExternalInstall"
+  ],
+  "pre_uninstall": [
+    "$helper = (Resolve-Path \"$bucketsdir/*/scripts/persist-external.ps1\" -ErrorAction SilentlyContinue | Select-Object -First 1).Path",
+    "if (!$helper) { throw 'persist_external: persist-external.ps1 not found under scripts/ in any bucket' }",
+    ". $helper",
+    "Invoke-PersistExternalUninstall"
+  ],
+  "checkver": {
+    "url": "https://api.github.com/repos/jitwxs/163MusicLyrics/releases/latest",
+    "regex": "\"tag_name\":\\s*\"v(?<tag>[\\d.]+)\"[\\s\\S]*?MusicLyricApp-(?<version>[\\d.]+)-win-x64\\.zip"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/jitwxs/163MusicLyrics/releases/download/v$matchTag/MusicLyricApp-$version-win-x64.zip"
+      },
+      "32bit": {
+        "url": "https://github.com/jitwxs/163MusicLyrics/releases/download/v$matchTag/MusicLyricApp-$version-win-x86.zip"
+      }
+    }
+  }
+}
