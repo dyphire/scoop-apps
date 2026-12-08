@@ -1,5 +1,5 @@
 {
-    "version": "3.5.0-beta.2",
+    "version": "3.5.0-beta.4",
     "description": "High-precision automation assistant. Designed for heavy-duty operations and maximum efficiency in Arknights: Endfield.",
     "homepage": "https://github.com/MaaEnd/MaaEnd",
     "license": "AGPL-3.0",
@@ -15,12 +15,12 @@
     "pre_uninstall": "Start-Process powershell -ArgumentList '-NoProfile -Command Stop-Process -Name \"MaaEnd\" -Force' -Verb RunAs -WindowStyle Hidden",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MaaEnd/MaaEnd/releases/download/v3.5.0-beta.2/MaaEnd-win-x86_64-v3.5.0-beta.2.zip",
-            "hash": "0cb27f65b977df573556943e5279fd8133115022110725e6d2e807ca5ec77a46"
+            "url": "https://github.com/MaaEnd/MaaEnd/releases/download/v3.5.0-beta.4/MaaEnd-win-x86_64-v3.5.0-beta.4.zip",
+            "hash": "37847d771fe0b324137e5e43ee4153956efafbc9ce62882bc1d061468f3bff8d"
         },
         "arm64": {
-            "url": "https://github.com/MaaEnd/MaaEnd/releases/download/v3.5.0-beta.2/MaaEnd-win-aarch64-v3.5.0-beta.2.zip",
-            "hash": "86f11677ec85266a1ed1a1e1cf66b11a097f36860a8a0c4a502a4a56857dfe3f"
+            "url": "https://github.com/MaaEnd/MaaEnd/releases/download/v3.5.0-beta.4/MaaEnd-win-aarch64-v3.5.0-beta.4.zip",
+            "hash": "71466c74906ed54cab24120bda8224593793cfeb9c9cbecd1859117a48c7f25d"
         }
     },
     "bin": "MaaEnd.exe",

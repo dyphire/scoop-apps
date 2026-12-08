@@ -1,18 +1,18 @@
 {
-    "version": "28.0.0-nightly20261206c305a244ba",
+    "version": "28.0.0-nightly20261208234efd7070",
     "description": "An asynchronous event driven JavaScript runtime designed to build scalable network applications. (nightly verison)",
     "homepage": "https://nodejs.org",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://nodejs.org/download/nightly/v28.0.0-nightly20261206c305a244ba/node-v28.0.0-nightly20261206c305a244ba-win-x64.7z",
-            "hash": "a9ab17ba047743069b47184161b870a6ea4c69d4bf5089e696f65abafb4e5d47",
-            "extract_dir": "node-v28.0.0-nightly20261206c305a244ba-win-x64"
+            "url": "https://nodejs.org/download/nightly/v28.0.0-nightly20261208234efd7070/node-v28.0.0-nightly20261208234efd7070-win-x64.7z",
+            "hash": "3e6bc687e374ff2f35ba09f0a40bd442c16ffb33a5c73be9c745ed0b88adb395",
+            "extract_dir": "node-v28.0.0-nightly20261208234efd7070-win-x64"
         },
         "arm64": {
-            "url": "https://nodejs.org/download/nightly/v28.0.0-nightly20261206c305a244ba/node-v28.0.0-nightly20261206c305a244ba-win-arm64.7z",
-            "hash": "b0f3f7fc4809b8bb0d615255375d85061822bd4537d072be98c5efaaef6943d4",
-            "extract_dir": "node-v28.0.0-nightly20261206c305a244ba-win-arm64"
+            "url": "https://nodejs.org/download/nightly/v28.0.0-nightly20261208234efd7070/node-v28.0.0-nightly20261208234efd7070-win-arm64.7z",
+            "hash": "e8bab25ea1054fd5640cd7bee7b5f0ab77e0c46c44c1376720259b1cd42f0f3d",
+            "extract_dir": "node-v28.0.0-nightly20261208234efd7070-win-arm64"
         }
     },
     "persist": [

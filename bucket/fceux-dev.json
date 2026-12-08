@@ -1,5 +1,5 @@
 {
-    "version": "2248-2d1f9670",
+    "version": "2252-3d9df7dc",
     "description": "Nintendo NES and Famicom emulator",
     "homepage": "http://www.fceux.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://ci.appveyor.com/api/buildjobs/x3avuc4egsj9xo95/artifacts/fceux-win64.zip",
-            "hash": "185d8b8b8dd9463085318a43e90a9a051ade6bf5300b33eb7772a312c2f6f4df",
+            "url": "https://ci.appveyor.com/api/buildjobs/sritwoo4tdjsyd8a/artifacts/fceux-win64.zip",
+            "hash": "627a59e50fa7f869ba7f70d976bf621866272cfa6052293735eac26b609f5f17",
             "bin": [
                 [
                     "fceux64.exe",
@@ -24,8 +24,8 @@
             ]
         },
         "32bit": {
-            "url": "https://ci.appveyor.com/api/buildjobs/2a7kr1h06mmao37m/artifacts/fceux-win32.zip",
-            "hash": "8091e8026a8f4da4930cd0814a30611106e0d2c5c4f14918c411edce046f9f04",
+            "url": "https://ci.appveyor.com/api/buildjobs/5ew6huga09efh6ll/artifacts/fceux-win32.zip",
+            "hash": "97370eeb08bcf050ba0596502fdcedfcf7788068cd9ebd38102a72ee93fdea8c",
             "bin": [
                 [
                     "fceux.exe",
