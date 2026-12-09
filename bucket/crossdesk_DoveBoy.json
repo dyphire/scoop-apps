@@ -1,5 +1,5 @@
 {
-    "version": "1.7.9-20261208",
+    "version": "1.7.9-1-20261209",
     "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
     "homepage": "https://www.crossdesk.cn/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.9-20261208/crossdesk-win-x64-v1.7.9-20261208.exe#/dl.7z",
-            "hash": "ab48e506359abe7aa09173721c6aa9d0a82b20b5614c333062da0d28f5b85be8",
+            "url": "https://github.com/kunkundi/crossdesk/releases/download/v1.7.9-1-20261209/crossdesk-win-x64-v1.7.9-1-20261209.exe#/dl.7z",
+            "hash": "b2907282f9329748c50cb488a5ae48c830ba958bbc7e59e5674fef92be9db93e",
             "pre_install": [
                 "Move-Item \"$dir\\`$APPDATA\\CrossDesk\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\*.ico\" -Force -Recurse"
