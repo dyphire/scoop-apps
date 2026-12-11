@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.04-3564be9",
+    "version": "2026.12.10-bbb5732",
     "description": "Cursor Agent command-line interface (CLI) for AI coding agents",
     "homepage": "https://cursor.com/docs/cli/overview",
     "license": "proprietary",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://downloads.cursor.com/lab/2026.12.04-3564be9/windows/x64/agent-cli-package.zip",
-            "hash": "5283233b102e2e03062aae863cf93f94a036666aa449940e76980107cdfa7b6b"
+            "url": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/windows/x64/agent-cli-package.zip",
+            "hash": "08e09455787ce33d6acde2095e7ebb6f815f0c46028cb99c97c5a9a59da1e39d"
         },
         "arm64": {
-            "url": "https://downloads.cursor.com/lab/2026.12.04-3564be9/windows/arm64/agent-cli-package.zip",
-            "hash": "83516a5f4eb3233c78e4edb3e37f855fc47a905af6374b0664d314e2d465fd29"
+            "url": "https://downloads.cursor.com/lab/2026.12.10-bbb5732/windows/arm64/agent-cli-package.zip",
+            "hash": "0e29c5030c7151e4835ab76a763731d46bdebf6f3589967f13db59fe119977b6"
         }
     },
     "extract_dir": "dist-package",

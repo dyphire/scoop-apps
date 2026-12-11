@@ -1,12 +1,12 @@
 {
-    "version": "1.216.0+390",
+    "version": "1.196.1+361",
     "description": "Mobile client for Codex and Claude, controlling coding agents from your phone through a WebSocket bridge.",
     "homepage": "https://github.com/K9i-0/sozoro",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/K9i-0/sozoro/releases/download/windows%2Fv1.216.0%2B390/CC-Pocket-windows-x64-v1.216.0.zip",
-            "hash": "13451814c936c181d4e1ef5ea2a0e0e2627a1e6c1538d015b448be62969cafb3"
+            "url": "https://github.com/K9i-0/sozoro/releases/download/windows%2Fv1.196.1%2B361/CC-Pocket-windows-x64-v1.196.1.zip",
+            "hash": "5d1d816e0e7b5c8381274d108429cd1dd87e2212154fc21c1efee2149f40f604"
         }
     },
     "extract_dir": "CC-Pocket-windows-x64",
@@ -34,5 +34,7 @@
         },
         "extract_dir": "CC-Pocket-windows-x64"
     },
-    "notes": "上游仓库已从 K9i-0/ccpocket 更名为 K9i-0/sozoro，本清单仍使用应用名 ccpocket。"
+    "notes": [
+        "上游仓库已从 K9i-0/ccpocket 更名为 K9i-0/sozoro，本清单仍使用应用名 ccpocket。"
+    ]
 }
