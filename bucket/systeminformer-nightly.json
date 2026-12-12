@@ -1,20 +1,20 @@
 {
-    "version": "4.0.26343.209",
+    "version": "4.0.26345.1956",
     "description": "A powerful, multi-purpose tool that helps you monitor system resources, debug software and detect malware.",
     "homepage": "https://systeminformer.sourceforge.io",
     "license": "MIT",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/winsiderss/si-builds/releases/download/4.0.26343.209/systeminformer-build-win32-bin.zip",
-            "hash": "bae407a55c598a56b04b72f9c683215e2555ae19a15cdfb5be3c59c79d4d2923"
+            "url": "https://github.com/winsiderss/si-builds/releases/download/4.0.26345.1956/systeminformer-build-win32-bin.zip",
+            "hash": "bf0b51d651847bc6541be876d237460e425bc945572a0316dc20d35044d35d55"
         },
         "64bit": {
-            "url": "https://github.com/winsiderss/si-builds/releases/download/4.0.26343.209/systeminformer-build-win64-bin.zip",
-            "hash": "88f68a139f602225be41d221668c85a70c6aa5d7b6c08ab621ec034c107fa664"
+            "url": "https://github.com/winsiderss/si-builds/releases/download/4.0.26345.1956/systeminformer-build-win64-bin.zip",
+            "hash": "97792ea825ea909973d89fa183398ef7964743dd9a3975bd686fc1b14bf5935f"
         },
         "arm64": {
-            "url": "https://github.com/winsiderss/si-builds/releases/download/4.0.26343.209/systeminformer-build-arm64-bin.zip",
-            "hash": "43b68566a4cecd87bd10e93a4b30c4af22a5a61afa911f91156c93e99273bdf6"
+            "url": "https://github.com/winsiderss/si-builds/releases/download/4.0.26345.1956/systeminformer-build-arm64-bin.zip",
+            "hash": "77ace6b53a802caeb61eaf8547d46f7ba7aac4e6a3cf723446487a3331ffd9ff"
         }
     },
     "pre_install": [
