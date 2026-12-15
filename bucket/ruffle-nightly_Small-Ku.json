@@ -1,5 +1,5 @@
 {
-	"version": "2026-12-13",
+	"version": "2026-12-15",
 	"description": "A Flash Player emulator written in Rust",
 	"homepage": "https://ruffle.rs/",
 	"license": {
@@ -8,12 +8,12 @@
 	},
 	"architecture": {
 		"64bit": {
-			"url": "https://github.com/ruffle-rs/ruffle/releases/download/nightly-2026-12-13/ruffle-nightly-2026_12_13-windows-x86_64.zip",
-			"hash": "feb9a9afff81572050013a3db54655ad0bc85357c887e40f88ee91f6be00a0a3"
+			"url": "https://github.com/ruffle-rs/ruffle/releases/download/nightly-2026-12-15/ruffle-nightly-2026_12_15-windows-x86_64.zip",
+			"hash": "f103212cc24b4ae7d2435a0c9c60e541a3e6cc21a12d3741e65eabe0a792ba8f"
 		},
 		"32bit": {
-			"url": "https://github.com/ruffle-rs/ruffle/releases/download/nightly-2026-12-13/ruffle-nightly-2026_12_13-windows-x86_32.zip",
-			"hash": "25e1b479e03f7b61128cc3ea4e073451f51faff15dd708e1712b455436aeab8f"
+			"url": "https://github.com/ruffle-rs/ruffle/releases/download/nightly-2026-12-15/ruffle-nightly-2026_12_15-windows-x86_32.zip",
+			"hash": "2c3726ea06597e5d3a509f86f3e2f3608bb61dd4aa2f38c02c77ff934c59e262"
 		}
 	},
 	"shortcuts": [["ruffle.exe", "Ruffle"]],

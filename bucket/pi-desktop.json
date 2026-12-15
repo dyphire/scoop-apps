@@ -1,32 +1,41 @@
 {
-  "version": "1.9.1",
-  "description": "A native-feeling desktop shell for the Pi Coding Agent, built with Tauri + Lit.",
-  "homepage": "https://github.com/LCorleone/pi-desktop",
-  "license": "MIT",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/LCorleone/pi-desktop/releases/download/v1.9.1/Pi.Desktop_1.9.1_x64-setup.exe#/dl.7z",
-      "hash": "5c1d39e9b95817881e579161b278d5431d5ef88b1b9941d1b50c2bad389c68b8"
-    }
-  },
-  "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Force -Recurse",
-  "bin": "pi-desktop.exe",
-  "shortcuts": [
-    [
-      "pi-desktop.exe",
-      "Pi Desktop"
-    ]
-  ],
-  "checkver": {
-    "url": "https://github.com/LCorleone/pi-desktop/releases",
-    "regex": "tag_name=v([\\d.]+)"
-  },
-  "autoupdate": {
+    "version": "0.24.0",
+    "description": "The desktop workspace for AI coding agents.",
+    "homepage": "https://github.com/vastsa/PI-Desktop",
+    "license": "LGPL-3.0-or-later",
     "architecture": {
-      "64bit": {
-        "url": "https://github.com/LCorleone/pi-desktop/releases/download/v$version/Pi.Desktop_$version_x64-setup.exe#/dl.7z"
-      }
+        "64bit": {
+            "url": "https://github.com/vastsa/PI-Desktop/releases/download/v0.24.0/PI-Desktop-Portable-0.24.0.zip",
+            "hash": "6e2ab5218388eb51e66d44e19998bd03f98ea6bd122274d0ea78ed8ddf7f3ffd"
+        }
+    },
+    "installer": {
+        "script": [
+            ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
+            "New-PersistDirectory \"$env:USERPROFILE\\.pi-desktop\" \"$persist_dir\\.pi-desktop\" -Migrate",
+            "New-PersistDirectory \"$env:APPDATA\\PI-Desktop\" \"$persist_dir\\appdata\" -Migrate"
+        ]
+    },
+    "pre_uninstall": [
+        "$bucket = $install.bucket",
+        ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
+        "Stop-App",
+        "Remove-Junction \"$env:USERPROFILE\\.pi-desktop\"",
+        "Remove-Junction \"$env:APPDATA\\PI-Desktop\""
+    ],
+    "bin": "PI-Desktop.exe",
+    "shortcuts": [
+        [
+            "PI-Desktop.exe",
+            "PI-Desktop"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/vastsa/PI-Desktop/releases/download/v$version/PI-Desktop-Portable-$version.zip"
+            }
+        }
     }
-  },
-  "notes": "This manifest tracks pre-release builds. The app requires the Pi Coding Agent CLI: npm install -g @earendil-works/pi-coding-agent"
 }

@@ -1,16 +1,16 @@
 {
-    "version": "20261211.225605",
+    "version": "20261214.175909",
     "description": "Modern music player written in Rust using GPUI, focused on performance, extensibility and design (nightly build from master)",
     "homepage": "https://git.mailliw.org/hummingbird/hummingbird",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
             "url": "https://git.mailliw.org/hummingbird/hummingbird/releases/download/latest/Hummingbird-x86_64.exe#/Hummingbird.exe",
-            "hash": "442536c64f33efd69129b0e1448e7aae189803564aea3bdd9369d7b9d8b1e1c2"
+            "hash": "4594119a3fad623888c916e7b6d6c7f689a27c9ce52f7b52b795c7bceb3cbbf9"
         },
         "arm64": {
             "url": "https://git.mailliw.org/hummingbird/hummingbird/releases/download/latest/Hummingbird-aarch64.exe#/Hummingbird.exe",
-            "hash": "c115027af53e3b3879f5fa27c8ab4f86af982879a01d3f305ebd22347c54eb0a"
+            "hash": "81b4b2f7411183476632a0da7ef6c3be281762fd39fdd3c1400ea879f8ec9e80"
         }
     },
     "bin": "Hummingbird.exe",
