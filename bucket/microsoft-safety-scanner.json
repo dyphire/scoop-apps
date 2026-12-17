@@ -1,16 +1,16 @@
 {
-    "version": "1.467.28.0",
+    "version": "1.467.33.0",
     "description": "A scan tool designed to find and remove malware from Windows computers.",
     "homepage": "https://learn.microsoft.com/en-us/defender-endpoint/safety-scanner-download",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://definitionupdates.microsoft.com/packages/content/msert.exe?packageType=Scanner&packageVersion=1.467.28.0&arch=amd64",
-            "hash": "40776858553d992874d99b7b679c813762b1d8afea41fc1a65bba5fefed6efe9"
+            "url": "https://definitionupdates.microsoft.com/packages/content/msert.exe?packageType=Scanner&packageVersion=1.467.33.0&arch=amd64",
+            "hash": "bd4c61e5f56f4d65cdf799a62be59da3e7d9cb9c6d4627b1c2fa11441d0b322b"
         },
         "32bit": {
-            "url": "https://definitionupdates.microsoft.com/packages/content/msert.exe?packageType=Scanner&packageVersion=1.467.28.0&arch=x86",
-            "hash": "8ac915e1d7245c2847160d2ed9dd7866e31d32ceb56f02d7faa92b79ecb7c9f6"
+            "url": "https://definitionupdates.microsoft.com/packages/content/msert.exe?packageType=Scanner&packageVersion=1.467.33.0&arch=x86",
+            "hash": "e61043f0ac74dc6aae10cf5e22dcc9b32f02d7285f1fea895c1cdca5c113ccff"
         }
     },
     "bin": "msert.exe",
