@@ -1,16 +1,16 @@
 {
-    "version": "0.154.0",
+    "version": "0.178.0",
     "description": "OpenAI Codex for Rust - AI-powered code completion and generation tool",
     "homepage": "https://github.com/openai/codex",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.154.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
-            "hash": "94cc5b3632769504c809f6c0364b693c0dfddc5c30c8361095d2263a07ac45a4"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-package-x86_64-pc-windows-msvc.tar.gz",
+            "hash": "b46485bda8f31d2368e59f6afab21dacc0497b2324c72c64ed36e3cbc017ba64"
         },
         "arm64": {
-            "url": "https://github.com/openai/codex/releases/download/rust-v0.154.0/codex-package-aarch64-pc-windows-msvc.tar.gz",
-            "hash": "fcd888733e50e40acaf4278bedfbf4245cb2b934c99c6e5b263da850fd9f90c2"
+            "url": "https://github.com/openai/codex/releases/download/rust-v0.178.0/codex-package-aarch64-pc-windows-msvc.tar.gz",
+            "hash": "278d697205e3da28496d9178b88522d2bb098b8b7035124eb30f65f17c5a3600"
         }
     },
     "bin": [
