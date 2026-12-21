@@ -1,18 +1,18 @@
 {
     "homepage": "https://github.com/sethkor/s3kor",
     "description": "Fast S3 Tools built in GoLang Using Multiparts and Concurrency",
-    "version": "0.15.0",
+    "version": "0.17.0",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sethkor/s3kor/releases/download/v0.15.0/s3kor_0.15.0_Windows_amd64.zip",
+            "url": "https://github.com/sethkor/s3kor/releases/download/v0.17.0/s3kor_0.17.0_Windows_amd64.zip",
             "bin": "s3kor.exe",
-            "hash": "69fa82683f922804db534ba4993c83f44b624f143c7d399292654fff1fae7133"
+            "hash": "9d07e90133b86a2dd7a34f2c77fb12912a03e60ff8ddafc7ef513338b40467bc"
         },
         "arm64": {
-            "url": "https://github.com/sethkor/s3kor/releases/download/v0.15.0/s3kor_0.15.0_Windows_arm64.zip",
+            "url": "https://github.com/sethkor/s3kor/releases/download/v0.17.0/s3kor_0.17.0_Windows_arm64.zip",
             "bin": "s3kor.exe",
-            "hash": "8f2fd9064ce5d15dc3a63b15c3795dad758eac519971753410cb35dcdf73e3c4"
+            "hash": "d27af1e5410fac7e6a60945f8d44b24feacd8b425177260c282cc04034c8ba84"
         }
     },
     "checkver": "github",

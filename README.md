@@ -83,9 +83,9 @@ scoop bucket add apps https://gitee.com/kkzzhizhou/scoop-apps
 - WinApps-share/WinApps-bucket
 - kengwang/scoop-ctftools-bucket
 - Small-Ku/turbo-bucket
+- noql-net/scoop
 - ygguorun/scoop-bucket
 - brian6932/dank-scoop
-- noql-net/scoop
 - batkiz/backit
 - aliesbelik/poldi
 - Velgus/Scoop-Portapps
