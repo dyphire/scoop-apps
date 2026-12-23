@@ -1,8 +1,8 @@
 {
   "version": "0.3.1030",
-  "description": "A fast, lightweight desktop editor built with Rust and its own rendering engine.",
+  "description": "A lighter, faster, more comfortable desktop editor",
   "homepage": "https://winc.si",
-  "license": "GPL-3.0",
+  "license": "GPL-3.0-or-later",
   "architecture": {
     "64bit": {
       "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.3.1030/Winc-0.3.1030-windows-x64-portable.zip",
@@ -13,7 +13,20 @@
       "hash": "98d5b3b8267912570a5636cd13c6cada3e1c19186bb21bd1ad5ddd5b57029c4a"
     }
   },
-  "bin": "winc.exe",
+  "bin": [
+    [
+      "winc.exe",
+      "winc",
+      "--launcher"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "winc.exe",
+      "Winc"
+    ]
+  ],
+  "persist": "data",
   "checkver": {
     "github": "https://github.com/DEEIX-AI/Winc"
   },
@@ -25,6 +38,9 @@
       "arm64": {
         "url": "https://github.com/DEEIX-AI/Winc/releases/download/v$version/Winc-$version-windows-arm64-portable.zip"
       }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS"
     }
   }
 }
