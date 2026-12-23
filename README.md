@@ -75,8 +75,8 @@ scoop bucket add apps https://gitee.com/kkzzhizhou/scoop-apps
 - EFLKumo/jam
 - wzv5/ScoopBucket
 - TheRandomLabs/Scoop-Python
-- amorphobia/siku
 - naderi/scoop-bucket
+- amorphobia/siku
 - jonz94/scoop-sarasa-nerd-fonts
 - NyaMisty/scoopbucketmisty
 - Scoopforge/Extras-Plus
