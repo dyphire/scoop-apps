@@ -87,12 +87,12 @@ scoop bucket add apps https://gitee.com/kkzzhizhou/scoop-apps
 - ygguorun/scoop-bucket
 - brian6932/dank-scoop
 - batkiz/backit
-- aliesbelik/poldi
 - Velgus/Scoop-Portapps
 - asimov-platform/scoop-bucket
 - ocodo/wezterm-alt-windows-icon-builds
 - SayCV/scoop-cvp
 - Darkatse/Scoop-Darkatse
+- aliesbelik/poldi
 - AStupidBear/scoop-bear
 - Weidows-projects/scoop-3rd
 - mo-san/scoop-bucket
