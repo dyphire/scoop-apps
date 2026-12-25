@@ -1,67 +1,67 @@
 {
-  "version": "2.0.1-202-gf891464e175f",
-  "description": "Sony PlayStation Portable (PSP) emulator",
-  "homepage": "https://www.ppsspp.org",
-  "license": "GPL-2.0-or-later",
-  "architecture": {
-    "64bit": {
-      "url": "https://builds.ppsspp.org/builds/v2.0.1-202-gf891464e175f/ppsspp_win_v2.0.1-202-gf891464e175f.zip",
-      "hash": "a75e1767825f66d76047f32c2eaca98e2e400163774d71ef5e2d2fa1006eb89b",
-      "shortcuts": [
-        [
-          "PPSSPPWindows64.exe",
-          "Sony PlayStation Portable [psp][ppsspp] (dev)"
-        ]
-      ]
-    },
-    "32bit": {
-      "url": "https://builds.ppsspp.org/builds/v2.0.1-202-gf891464e175f/ppsspp_win_v2.0.1-202-gf891464e175f.zip",
-      "hash": "a75e1767825f66d76047f32c2eaca98e2e400163774d71ef5e2d2fa1006eb89b",
-      "shortcuts": [
-        [
-          "PPSSPPWindows.exe",
-          "Sony PlayStation Portable [psp][ppsspp] (dev)"
-        ]
-      ]
-    },
-    "arm64": {
-      "url": "https://builds.ppsspp.org/builds/v2.0.1-202-gf891464e175f/PPSSPPWindowsARM64_v2.0.1-202-gf891464e175f.zip",
-      "hash": "9cd97fe4506d6fde1de69525e96bc3e4c4eb8812543c3fe1802e2acc1e34f1fa",
-      "shortcuts": [
-        [
-          "PPSSPPWindowsARM64.exe",
-          "Sony PlayStation Portable [psp][ppsspp] (dev)"
-        ]
-      ]
-    }
-  },
-  "pre_install": [
-    "if (!(Test-Path \"$persist_dir\")) {",
-    "   New-item \"$persist_dir\" -ItemType Directory | Out-Null",
-    "   New-item \"$persist_dir\\memstick\" -ItemType Directory | Out-Null",
-    "}"
-  ],
-  "persist": [
-    "memstick",
-    "assets",
-    "demos"
-  ],
-  "checkver": {
-    "url": "https://builds.ppsspp.org/meta/history.json",
-    "regex": "ppsspp_win_v(?<version>[\\d.]+)-(?<build>[\\d]+)-g(?<commit>[\\da-fA-F]+)\\.zip",
-    "replace": "${version}-${build}-g${commit}"
-  },
-  "autoupdate": {
+    "version": "2.0.2-29-gbd0dbffd7694",
+    "description": "Sony PlayStation Portable (PSP) emulator",
+    "homepage": "https://www.ppsspp.org",
+    "license": "GPL-2.0-or-later",
     "architecture": {
-      "64bit": {
-        "url": "https://builds.ppsspp.org/builds/v$matchVersion-$matchBuild-g$matchCommit/ppsspp_win_v$matchVersion-$matchBuild-g$matchCommit.zip"
-      },
-      "32bit": {
-        "url": "https://builds.ppsspp.org/builds/v$matchVersion-$matchBuild-g$matchCommit/ppsspp_win_v$matchVersion-$matchBuild-g$matchCommit.zip"
-      },
-      "arm64": {
-        "url": "https://builds.ppsspp.org/builds/v$matchVersion-$matchBuild-g$matchCommit/PPSSPPWindowsARM64_v$matchVersion-$matchBuild-g$matchCommit.zip"
-      }
+        "64bit": {
+            "url": "https://builds.ppsspp.org/builds/v2.0.2-29-gbd0dbffd7694/ppsspp_win_v2.0.2-29-gbd0dbffd7694.zip",
+            "hash": "1ca82a7b0acb44314993aed556ea4642282e236fe347ddce175e3ab9292d0710",
+            "shortcuts": [
+                [
+                    "PPSSPPWindows64.exe",
+                    "Sony PlayStation Portable [psp][ppsspp] (dev)"
+                ]
+            ]
+        },
+        "32bit": {
+            "url": "https://builds.ppsspp.org/builds/v2.0.2-29-gbd0dbffd7694/ppsspp_win_v2.0.2-29-gbd0dbffd7694.zip",
+            "hash": "1ca82a7b0acb44314993aed556ea4642282e236fe347ddce175e3ab9292d0710",
+            "shortcuts": [
+                [
+                    "PPSSPPWindows.exe",
+                    "Sony PlayStation Portable [psp][ppsspp] (dev)"
+                ]
+            ]
+        },
+        "arm64": {
+            "url": "https://builds.ppsspp.org/builds/v2.0.2-29-gbd0dbffd7694/PPSSPPWindowsARM64_v2.0.2-29-gbd0dbffd7694.zip",
+            "hash": "ad47b2225d24cc8445ee09cccc7cc3541995222acde2a6e149ce4776c8c155b8",
+            "shortcuts": [
+                [
+                    "PPSSPPWindowsARM64.exe",
+                    "Sony PlayStation Portable [psp][ppsspp] (dev)"
+                ]
+            ]
+        }
+    },
+    "pre_install": [
+        "if (!(Test-Path \"$persist_dir\")) {",
+        "   New-item \"$persist_dir\" -ItemType Directory | Out-Null",
+        "   New-item \"$persist_dir\\memstick\" -ItemType Directory | Out-Null",
+        "}"
+    ],
+    "persist": [
+        "memstick",
+        "assets",
+        "demos"
+    ],
+    "checkver": {
+        "url": "https://builds.ppsspp.org/meta/history.json",
+        "regex": "ppsspp_win_v(?<version>[\\d.]+)-(?<build>[\\d]+)-g(?<commit>[\\da-fA-F]+)\\.zip",
+        "replace": "${version}-${build}-g${commit}"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://builds.ppsspp.org/builds/v$matchVersion-$matchBuild-g$matchCommit/ppsspp_win_v$matchVersion-$matchBuild-g$matchCommit.zip"
+            },
+            "32bit": {
+                "url": "https://builds.ppsspp.org/builds/v$matchVersion-$matchBuild-g$matchCommit/ppsspp_win_v$matchVersion-$matchBuild-g$matchCommit.zip"
+            },
+            "arm64": {
+                "url": "https://builds.ppsspp.org/builds/v$matchVersion-$matchBuild-g$matchCommit/PPSSPPWindowsARM64_v$matchVersion-$matchBuild-g$matchCommit.zip"
+            }
+        }
     }
-  }
 }
