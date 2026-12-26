@@ -112,7 +112,6 @@ scoop bucket add apps https://gitee.com/kkzzhizhou/scoop-apps
 - krproject/qi-windows
 - rivy/scoop-bucket
 - KnotUntied/scoop-fonts
-- excitoon/scoop-user
 - alextwothousand/scoop-bucket
 - p8rdev/scoop-portableapps
 - AntonOks/scoop-aoks
@@ -121,6 +120,7 @@ scoop bucket add apps https://gitee.com/kkzzhizhou/scoop-apps
 - maboloshi/scoop-private
 - natecohen/scoop-av
 - typst-community/scoop-bucket
+- excitoon/scoop-user
 - zeldrisho/scoop-bucket
 - BenjaminMichaelis/Config
 - Deide/deide-bucket
