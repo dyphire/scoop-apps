@@ -1,0 +1,31 @@
+{
+    "version": "0.30.1",
+    "description": "Effortless binary manager",
+    "homepage": "https://github.com/marcosnils/bin",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/marcosnils/bin/releases/download/v0.30.1/bin_0.30.1_windows_amd64.exe#/bin.exe",
+            "hash": "5e459309908c4b8ebf2e0bdee9a374c69919232b89468805b007fccece20759c"
+        },
+        "arm64": {
+            "url": "https://github.com/marcosnils/bin/releases/download/v0.30.1/bin_0.30.1_windows_arm64.exe#/bin.exe",
+            "hash": "03212e886b16ac498870c893f937f230aee9b1a5d415315dd1bec477528f8a47"
+        }
+    },
+    "bin": "bin.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/marcosnils/bin/releases/download/v$version/bin_$version_windows_amd64.exe#/bin.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/marcosnils/bin/releases/download/v$version/bin_$version_windows_arm64.exe#/bin.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}
