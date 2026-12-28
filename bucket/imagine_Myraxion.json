@@ -1,5 +1,5 @@
 {
-    "version": "2.8.4-20261227-26f1e6e",
+    "version": "2.8.4-20261228-f6b8d0f",
     "description": "Fast, compact image and animation viewer. Can be used as a standalone application or integrated as a Total Commander Lister plugin.",
     "homepage": "https://www.nyam.pe.kr/dev/imagine/",
     "license": {
@@ -11,8 +11,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://raw.githubusercontent.com/nyam1003/imagine/26f1e6ea5dc1c04c15b4d47869a972c9fc566983/x64/Imagine_2.8.4_x64_Unicode_Full.zip",
-            "hash": "1332c3663a0d107e21c73b3f075f7eb8fd1a29633a9df38a8144bce100eac5dd",
+            "url": "https://raw.githubusercontent.com/nyam1003/imagine/f6b8d0ff33ca53cbe980955e0a4f2ea3204a8391/x64/Imagine_2.8.4_x64_Unicode_Full.zip",
+            "hash": "800f1dadf1365c91beffce45135efa48876587cc5754d6c8bd8331fd17ec547c",
             "bin": [
                 "Imagine64.exe",
                 [
@@ -28,8 +28,8 @@
             ]
         },
         "32bit": {
-            "url": "https://raw.githubusercontent.com/nyam1003/imagine/26f1e6ea5dc1c04c15b4d47869a972c9fc566983/Imagine_2.8.4_Unicode_Full.zip",
-            "hash": "037f87ab489ce6093faf5b8acbfe964508c3d04f9d8758df604b5056f52a2f0e",
+            "url": "https://raw.githubusercontent.com/nyam1003/imagine/f6b8d0ff33ca53cbe980955e0a4f2ea3204a8391/Imagine_2.8.4_Unicode_Full.zip",
+            "hash": "8fe849bd490e39a17f463c2f86e6e46172e52dfd908d78df694a93cb22189239",
             "bin": "Imagine.exe",
             "shortcuts": [
                 [
@@ -39,8 +39,8 @@
             ]
         },
         "arm64": {
-            "url": "https://raw.githubusercontent.com/nyam1003/imagine/26f1e6ea5dc1c04c15b4d47869a972c9fc566983/arm64/Imagine_2.8.4_arm64_Unicode_Full.zip",
-            "hash": "07e3c03db61d4917f318789e9664d65b9ba46e6d8df8d59ef69da0a1be2c5379",
+            "url": "https://raw.githubusercontent.com/nyam1003/imagine/f6b8d0ff33ca53cbe980955e0a4f2ea3204a8391/arm64/Imagine_2.8.4_arm64_Unicode_Full.zip",
+            "hash": "4163490a8a9662fe61e0ff796c1c12714132602d31b956a4f1c6a383e8fcfd82",
             "bin": [
                 "ImagineA64.exe",
                 [

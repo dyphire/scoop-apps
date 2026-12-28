@@ -1,5 +1,5 @@
 {
-    "version": "1.6.12",
+    "version": "1.6.13",
     "description": "猫窝 Meow TV｜跨端影视客户端：手机、电脑、电视、NAS 同源同进度，支持弹幕、直播与个人片库；内容源由用户自行导入；cross-platform (Web/PC/TV/NAS) IPTV & VOD player with danmaku, TVBox/CatVod/Fongmi sources",
     "homepage": "https://upchr.github.io/meow/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/upchr/meow/releases/download/release-v1.6.12/MeowTV_04_win_setup_1.6.12.exe#/dl.7z",
-            "hash": "fbecb408140688081940600bf07f515be34cc0162cfe36a8d946a274a9f9526b",
+            "url": "https://github.com/upchr/meow/releases/download/release-v1.6.13/MeowTV_04_win_setup_1.6.13.exe#/dl.7z",
+            "hash": "ae611b1d33cc1ef93b2d079fa964cd25b4f31ce345fe8ca2de797ad74e3aa934",
             "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Force -Recurse"
         }
     },
