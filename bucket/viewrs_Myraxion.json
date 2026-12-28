@@ -1,0 +1,34 @@
+{
+    "version": "0.2.36",
+    "description": "Fast, minimalist GPU-accelerated cross-platform image viewer written in Rust + GPUI.",
+    "homepage": "https://github.com/pandaJS404/ViewRS",
+    "license": {
+        "identifier": "LicenseRef-MITNC-1.0",
+        "url": "https://github.com/pandaJS404/ViewRS/blob/main/LICENSE"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/pandaJS404/ViewRS/releases/download/v0.2.36/ViewRS-v0.2.36-windows-x64.zip",
+            "hash": "56aaefe9164eeef678ca2c9fa045c740e77e722c06ef5fc73911bb00dfaa818a"
+        }
+    },
+    "extract_dir": "ViewRS-v0.2.36-windows-x64",
+    "shortcuts": [
+        [
+            "viewrs.exe",
+            "ViewRS"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/pandaJS404/ViewRS/releases/download/v$version/ViewRS-v$version-windows-x64.zip"
+            }
+        },
+        "extract_dir": "ViewRS-v$version-windows-x64",
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
