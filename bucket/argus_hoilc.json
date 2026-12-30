@@ -1,0 +1,31 @@
+{
+    "version": "0.10.1",
+    "description": "A modern task manager for Windows, built with Rust and GPUI Kit. | 现代 Windows 任务管理器",
+    "homepage": "https://argustask.com",
+    "license": "AGPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Ray-lea/Argus/releases/download/v0.10.1/Argus_0.10.1_x64.exe#/Argus.exe",
+            "hash": "812d1f60254ccd0c14a24a18b55605aa0f109dde2b6a08b99feb15e0d8238a54"
+        }
+    },
+    "shortcuts": [
+        [
+            "Argus.exe",
+            "Argus"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Ray-lea/Argus"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe#/Argus.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
