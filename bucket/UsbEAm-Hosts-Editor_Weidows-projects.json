@@ -1,35 +1,30 @@
 {
-    "version": "5.0.1",
+    "version": "3.63",
     "description": "多平台hosts修改",
-    "homepage": "https://www.dogfight360.com/blog/18627/",
-    "license": "Freeware",
-    "##": "下载 URL 含上传年月 (uploads/2026/01/...), 每版都变: checkver 从下载区锚点同时捕 path 与版本号, autoupdate 用 $matchPath 拼 URL",
+    "homepage": "https://www.dogfight360.com/blog/475/",
+    "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://www.dogfight360.com/blog/wp-content/uploads/2026/01/UsbEAm_Hosts_Editor_V5.0.1.zip",
-            "hash": "md5:4c8c3247dc4d31cd2c455519cf9191f9",
-            "extract_dir": "UsbEAm Hosts Editor"
+            "url": "https://github.com/Weidows-projects/scoop-3rd/releases/download/1.0.0/UsbEAm_Hosts_Editor.7z",
+            "hash": "8b640b77959df02c47aa8d4859d25cc0d723e8e63e136ea05968695543518f6a"
         }
     },
     "shortcuts": [
         [
-            "UsbEAm Hosts Editor.exe",
+            "UsbEAm Hosts Editor v3.62.exe",
             "UsbEAm Hosts Editor"
         ]
     ],
     "checkver": {
-        "url": "https://www.dogfight360.com/blog/18627/",
-        "regex": "Windows\\(7/8/10/11\\): <a href=\"https://www\\.dogfight360\\.com/blog/wp-content/uploads/(?<path>[\\d/]+)/UsbEAm_Hosts_Editor_V(?<version>[\\d.]+)\\.zip\"",
-        "replace": "${version}"
+        "url": "https://www.dogfight360.com/blog/475/",
+        "regex": "V(\\d+\\.\\d+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://www.dogfight360.com/blog/wp-content/uploads/$matchPath/UsbEAm_Hosts_Editor_V$version.zip",
+                "url": "https://github.com/Weidows-projects/scoop-3rd/releases/download/1.0.0/UsbEAm_Hosts_Editor.7z",
                 "hash": {
-                    "mode": "extract",
-                    "url": "https://www.dogfight360.com/blog/18627/",
-                    "regex": "$md5 UsbEAm_Hosts_Editor_V$version\\.zip"
+                    "mode": "download"
                 }
             }
         }

@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.30.073935",
+    "version": "2026.12.30.234559",
     "description": "Extension designed to enhance the usability of ComfyUI",
     "homepage": "https://github.com/Comfy-Org/ComfyUI-Manager",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
             "url": "https://github.com/Comfy-Org/ComfyUI-Manager/archive/refs/heads/main.zip",
-            "hash": "4f6ac45ba0ddedfcf5e2419aac8a616c34eb642dcdd0728bfbcaf7fc40c1a3f4",
+            "hash": "af852695f9cd1ae99011850190e72fe347f5a27342d23f2daf0cffdc492a241f",
             "installer": {
                 "script": [
                     "$NodeDir = \"$(appdir ComfyUI)/current/ComfyUI/custom_nodes/ComfyUI-Manager\"",
