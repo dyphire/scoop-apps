@@ -1,16 +1,16 @@
 {
-    "version": "0.1.22",
+    "version": "0.2.6",
     "description": "Native terminal coding agent with support for multiple model providers and file change review.",
     "homepage": "https://oi.egoist.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/egoist/oi/releases/download/v0.1.22/oi-windows-x64.exe#/oi.exe",
-            "hash": "e12bd9c4deb04a7f25ac5b4daf07312f4e9765aef75340d1361a15355ca693a8"
+            "url": "https://github.com/egoist/oi/releases/download/v0.2.6/oi-windows-x64.exe#/oi.exe",
+            "hash": "b9412d371d537d66afc2748a4d1766c3c31f1fc09daca84c4c1773a95d13eaf1"
         },
         "arm64": {
-            "url": "https://github.com/egoist/oi/releases/download/v0.1.22/oi-windows-arm64.exe#/oi.exe",
-            "hash": "cda6b105d5200df8db2873101de02e1aa0cf89d7e104601ae5e89e129e0780f3"
+            "url": "https://github.com/egoist/oi/releases/download/v0.2.6/oi-windows-arm64.exe#/oi.exe",
+            "hash": "73604746569920a7558540e2433bd02ec23ddc4f30848aae6c85bc71d400b424"
         }
     },
     "bin": "oi.exe",
