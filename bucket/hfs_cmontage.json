@@ -1,6 +1,6 @@
 {
   "version": "3.4.5",
-  "description": "A file server offering a virtual file system (vfs).",
+  "description": "A web file server to run on your computer",
   "homepage": "https://rejetto.com/hfs",
   "license": "GPL-3.0-or-later",
   "architecture": {
@@ -9,14 +9,26 @@
       "hash": "b815dcee01d30b68b756c41c8a1f86ab623abc25a046fe478ec12fb539ea707b"
     }
   },
-  "bin": "hfs.exe",
+  "pre_install": "if (!(Test-Path \"$persist_dir\\config.yaml\")) { New-Item \"$dir\\config.yaml\" | Out-Null }",
+  "bin": [
+    [
+      "hfs.exe",
+      "hfs",
+      "--cwd $dir"
+    ]
+  ],
   "shortcuts": [
     [
       "hfs.exe",
-      "HFS"
+      "HFS",
+      "--cwd $dir"
     ]
   ],
-  "persist": "config.yaml",
+  "persist": [
+    "config.yaml",
+    "logs",
+    "plugins"
+  ],
   "checkver": {
     "github": "https://github.com/rejetto/hfs"
   },

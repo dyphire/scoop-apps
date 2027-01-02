@@ -1,16 +1,16 @@
 {
-    "version": "0.5.3",
+    "version": "0.5.4",
     "description": "Bring your agent companion into the chat apps you already use. Runs on your machine, no server.",
     "homepage": "https://mingle.build",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/earayu/Mingle/releases/download/v0.5.3/mingle-0.5.3-windows-amd64.tar.gz",
-            "hash": "9f112aaa1c15f64348bc88ac9ade09aa86f9d87bf8e6b39b22247a138136d9c1"
+            "url": "https://github.com/earayu/Mingle/releases/download/v0.5.4/mingle-0.5.4-windows-amd64.tar.gz",
+            "hash": "49c35b6dbe14ce747dc44474cdcf907b4cade8c146f5ca9b464a81db503dbc11"
         },
         "arm64": {
-            "url": "https://github.com/earayu/Mingle/releases/download/v0.5.3/mingle-0.5.3-windows-arm64.tar.gz",
-            "hash": "8d0221591ea3002082702ca782854d3151381b988b114efe77843cddc93c5422"
+            "url": "https://github.com/earayu/Mingle/releases/download/v0.5.4/mingle-0.5.4-windows-arm64.tar.gz",
+            "hash": "58b423285f3db20648bdd0eae1f967dc1f5da8e8b0f6612dd41d71fb3017ed73"
         }
     },
     "shortcuts": [
